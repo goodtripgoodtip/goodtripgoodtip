@@ -2,9 +2,11 @@
 
 # GoodTripGoodTip
 
-**Giving old games a second life.**
+**Hands-on game reviews, mods, and tools.**
 
-Mods for classic games, made by an ex game dev with 30 years in the industry. I also share the occasional small tool from a side project.
+I’m a former game developer with 30 years in the industry. I review games on Steam and share mods and small tools here. I have a soft spot for Unity and modding, and I’m interested in games at any stage.
+
+[GoodTripReviews on Steam](https://store.steampowered.com/curator/46773323-goodtripreviews/) · [Share your game](https://steamcommunity.com/groups/goodtripreviews/discussions/0/571556073526411283/) · [YouTube](https://www.youtube.com/@GoodTripGoodTip) · [X](https://x.com/GoodTripGoodTip) · [TikTok](https://www.tiktok.com/@goodtripgoodtip)
 
 ## In the works
 

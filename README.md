@@ -6,19 +6,21 @@
 
 I’m a former game developer with 30 years in the industry. I review games on Steam and share mods and small tools here. I have a soft spot for Unity and modding, and I’m interested in games at any stage.
 
-[GoodTripReviews on Steam](https://store.steampowered.com/curator/46773323-goodtripreviews/) · [Share your game](https://steamcommunity.com/groups/goodtripreviews/discussions/0/571556073526411283/) · [YouTube](https://www.youtube.com/@GoodTripGoodTip) · [X](https://x.com/GoodTripGoodTip) · [TikTok](https://www.tiktok.com/@goodtripgoodtip)
+[GoodTripReviews on Steam](https://store.steampowered.com/curator/46773323-goodtripreviews/) · [Share your game](https://steamcommunity.com/groups/goodtripreviews/discussions/0/571556073526411283/) · [YouTube](https://www.youtube.com/@GoodTripGoodTip) · [X](https://x.com/GoodTripGoodTip) · [TikTok](https://www.tiktok.com/@goodtripgoodtip) · [Reddit profile](https://www.reddit.com/user/GoodTripGoodTip/) · [Reddit community](https://www.reddit.com/r/GoodTripGoodTip/)
 
-## In the works
+## Released projects
 
 ### NeonLoop
 
 ![NeonLoop concept art showing a neon desktop with symbols for window resizing, visual effects, and soundtracks](./neonloop-project-illustration.png)
 
-**NeonLoop** is a Windows mod in development for *2064: Read Only Memories*.
+**NeonLoop** is a free Windows mod for *2064: Read Only Memories*.
 
 - Resize the game window to fit your setup.
 - Adjust the visual effects to suit your screen.
 - Choose from optional soundtracks for another playthrough.
+
+[GitHub repository](https://github.com/goodtripgoodtip/ROMNeonLoop) · [Download NeonLoop v0.6.15](https://github.com/goodtripgoodtip/ROMNeonLoop/releases/tag/v0.6.15)
 
 ---
 
@@ -26,7 +28,7 @@ I’m a former game developer with 30 years in the industry. I review games on S
 
 A guided Windows installer for games and mods. The offline demo lets you try setup with an included example game.
 
-[GitHub repository](https://github.com/goodtripgoodtip/GameSetupKit) · [Download the offline demo](https://github.com/goodtripgoodtip/GameSetupKit/releases/download/v0.8.1/GameSetupKit-Windows-Demo-Offline-v0.8.1.zip)
+[GitHub repository](https://github.com/goodtripgoodtip/GameSetupKit) · [Download the offline demo](https://github.com/goodtripgoodtip/GameSetupKit/releases/download/v0.8.2/GameSetupKit-Windows-Demo-Offline-v0.8.2.zip)
 
 [Browse my repositories](https://github.com/goodtripgoodtip?tab=repositories)
 

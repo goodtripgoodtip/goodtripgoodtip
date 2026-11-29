@@ -10,7 +10,7 @@ I’m a former game developer with 30 years in the industry. I review games on S
 
 ## Support my work
 
-If you enjoy my mods or reviews, you can [Buy me a coffee on Patreon](https://www.patreon.com/17222283/join) for **$5/month**. [Patreon creator page](https://www.patreon.com/cw/GoodTripGoodTip)
+[Buy me a coffee on Patreon for $5](https://www.patreon.com/17222283/join).
 
 ## Released projects
 
@@ -34,7 +34,7 @@ A guided Windows installer for games and mods. The offline demo lets you try set
 
 [GitHub repository](https://github.com/goodtripgoodtip/GameSetupKit) · [Download the offline demo](https://github.com/goodtripgoodtip/GameSetupKit/releases/download/v0.8.2/GameSetupKit-Windows-Demo-Offline-v0.8.2.zip)
 
-[Browse my repositories](https://github.com/goodtripgoodtip?tab=repositories) · [itch.io creator profile](https://goodtripgoodtip.itch.io/) · [ModDB creator profile](https://www.moddb.com/members/goodtripgoodtip)
+[Browse my repositories](https://github.com/goodtripgoodtip?tab=repositories) · [itch.io creator profile](https://goodtripgoodtip.itch.io/) · [ModDB creator profile](https://www.moddb.com/members/goodtripgoodtip) · [Patreon creator page](https://www.patreon.com/cw/GoodTripGoodTip)
 
 I build and test these projects with [OpenAI Codex](https://github.com/openai/codex) as my AI co-developer. Projects I release here credit Codex in their README. [OpenAI on GitHub](https://github.com/openai)
 

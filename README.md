@@ -20,7 +20,7 @@ I’m a former game developer with 30 years in the industry. I review games on S
 - Adjust the visual effects to suit your screen.
 - Choose from optional soundtracks for another playthrough.
 
-[GitHub repository](https://github.com/goodtripgoodtip/ROMNeonLoop) · [Download NeonLoop v0.6.15](https://github.com/goodtripgoodtip/ROMNeonLoop/releases/tag/v0.6.15)
+[GitHub repository](https://github.com/goodtripgoodtip/ROMNeonLoop) · [Download NeonLoop v0.6.15](https://github.com/goodtripgoodtip/ROMNeonLoop/releases/tag/v0.6.15) · [itch.io](https://goodtripgoodtip.itch.io/neonloop) · [ModDB](https://www.moddb.com/mods/neonloop)
 
 ---
 
@@ -30,7 +30,7 @@ A guided Windows installer for games and mods. The offline demo lets you try set
 
 [GitHub repository](https://github.com/goodtripgoodtip/GameSetupKit) · [Download the offline demo](https://github.com/goodtripgoodtip/GameSetupKit/releases/download/v0.8.2/GameSetupKit-Windows-Demo-Offline-v0.8.2.zip)
 
-[Browse my repositories](https://github.com/goodtripgoodtip?tab=repositories)
+[Browse my repositories](https://github.com/goodtripgoodtip?tab=repositories) · [itch.io creator profile](https://goodtripgoodtip.itch.io/) · [ModDB creator profile](https://www.moddb.com/members/goodtripgoodtip)
 
 I build and test these projects with [OpenAI Codex](https://github.com/openai/codex) as my AI co-developer. Projects I release here credit Codex in their README. [OpenAI on GitHub](https://github.com/openai)
 

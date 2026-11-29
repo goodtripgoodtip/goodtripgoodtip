@@ -1,6 +1,6 @@
 ![A weathered desert temple transforms into a golden game world under a bright blue sky](./desert-restoration-banner.png)
 
-# Good Trip Good Tip
+# GoodTripGoodTip
 
 **Giving old games a second life.**
 

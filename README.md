@@ -8,6 +8,10 @@ I’m a former game developer with 30 years in the industry. I review games on S
 
 [GoodTripReviews on Steam](https://store.steampowered.com/curator/46773323-goodtripreviews/) · [Share your game](https://steamcommunity.com/groups/goodtripreviews/discussions/0/571556073526411283/) · [YouTube](https://www.youtube.com/@GoodTripGoodTip) · [X](https://x.com/GoodTripGoodTip) · [TikTok](https://www.tiktok.com/@goodtripgoodtip) · [Reddit profile](https://www.reddit.com/user/GoodTripGoodTip/) · [Reddit community](https://www.reddit.com/r/GoodTripGoodTip/)
 
+## Support my work
+
+If you enjoy my mods or reviews, you can [Buy me a coffee on Patreon](https://www.patreon.com/17222283/join) for **$5/month**. [Patreon creator page](https://www.patreon.com/cw/GoodTripGoodTip)
+
 ## Released projects
 
 ### NeonLoop

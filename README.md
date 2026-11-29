@@ -29,3 +29,8 @@ A guided Windows installer for games and mods. The offline demo lets you try set
 [Browse my repositories](https://github.com/goodtripgoodtip?tab=repositories)
 
 I build and test these projects with [OpenAI Codex](https://github.com/openai/codex) as my AI co-developer. Projects I release here credit Codex in their README. [OpenAI on GitHub](https://github.com/openai)
+
+
+## GoodTripReviews
+
+If you’re making a game, I’d like to see what you’re working on. On [GoodTripReviews](https://store.steampowered.com/curator/46773323-goodtripreviews/), I write reviews that show what makes a game stand out in play, where players might get stuck, and who might enjoy it. I’m especially fond of Unity games, and I make mods for fun, sometimes for games without built-in mod support. [Share your game and tell me what you’d like me to try](https://steamcommunity.com/groups/goodtripreviews/discussions/0/571556073526411283/).

@@ -1,4 +1,4 @@
-![A weathered desert temple transforms into a golden game world under a bright blue sky](./desert-restoration-banner.png)
+![Pixel-art desert temples, one weathered and one restored, under a cobalt sky](./pixel-temple-github.jpg)
 
 # GoodTripGoodTip
 

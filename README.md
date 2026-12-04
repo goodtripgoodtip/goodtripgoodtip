@@ -24,7 +24,7 @@ I’m a former game developer with 30 years in the industry. I review games on S
 - Adjust the visual effects to suit your screen.
 - Choose from optional soundtracks for another playthrough.
 
-[GitHub repository](https://github.com/goodtripgoodtip/ROMNeonLoop) · [Download NeonLoop v0.6.15](https://github.com/goodtripgoodtip/ROMNeonLoop/releases/tag/v0.6.15) · [itch.io](https://goodtripgoodtip.itch.io/neonloop) · [ModDB](https://www.moddb.com/mods/neonloop)
+[GitHub repository](https://github.com/goodtripgoodtip/ROMNeonLoop) · [Download NeonLoop](https://github.com/goodtripgoodtip/ROMNeonLoop/releases/latest) · [itch.io](https://goodtripgoodtip.itch.io/neonloop) · [ModDB](https://www.moddb.com/mods/neonloop)
 
 ---
 
